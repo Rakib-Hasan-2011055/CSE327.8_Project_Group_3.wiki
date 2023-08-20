@@ -10,7 +10,7 @@ End Time: 10:45 PM
 ## Decisions
 
 =========
-* Selected CSS/HTML, JavaScript, and PHP as the programming Language.
+* Selected CSS/HTML, JavaScript for the front end, PHP as the scripting language for the backend, and MySQL for Database.
 * Selected React as the framework.
 * Selected E-commerce store as the project
 
