@@ -26,8 +26,8 @@ Actions
 
 Action | Allocated team member(s) | deadline
 -- | -- | --
-Research Coding Standards | MAC, AAA | 19/8/2023
-Documentation Tool | NSN,RHB | 19/8/2023
+Research Coding Standards | MAC, AAA | 24/8/2023
+Documentation Tool | NSN,RHB | 24/8/2023
 
 <!--EndFragment-->
 </body>
