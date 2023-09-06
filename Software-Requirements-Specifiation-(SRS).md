@@ -57,7 +57,7 @@ In the ever-evolving world of technology and its services, the demand for a conv
 
 ## 1.1	Purpose
 
-The proposed “E-Commerce Site for Electronics” addresses this demand for digitalization by providing an online platform where individuals can browse through different electronic products through an intuitive and user-friendly UI and functionalities. Users can easily find their preferred items, discover new products, and compare products of different brands, which is often difficult in physical stores as stores sell limited brands or require an individual to spend hours walking around a market. Thus saving time and energy.
+The proposed “E-Commerce Site for Electronics” addresses this demand for digitalization by providing an online platform where individuals can browse through different electronic products through an intuitive and user-friendly UI and functionalities. Users can easily find their preferred items, discover new products, and compare products of different brands, which is often difficult in physical stores as stores sell limited brands or require an individual to spend hours walking around a market. Thus, saving time and energy.
 
 As it is often seen that people of the older generation face difficulties while using online platforms, the ease of use is kept in mind so that the website can be accessed and operated by people of all ages and backgrounds. This will be achieved through well-thought-out color contrasts, large fonts, simple languages, and minimal interaction needed to reach a successful purchase. Customers can also post reviews on forums allowing potential customers to analyze their decisions better.
 
