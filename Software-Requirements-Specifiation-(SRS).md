@@ -1,4 +1,4 @@
-# Software Requirements Specifications for  Clothing-based E-commerce Website
+# Software Requirements Specifications for  Electronics-based E-commerce Website
 
 **Prepared by:**
 
@@ -51,11 +51,11 @@ Revision| Date | Author(s) | Description
 # Chapter 1
 ## Introduction
 
-In the ever-evolving world of fashion and style, the demand for a convenient and immersive online shopping experience has reached new heights. With the world embracing digitalization, everything can and is expected to be accessible from the palm of our hands. Let it be education, food, healthcare, and even clothing. Thus, it is crucial that there are always accessible and user-friendly platforms on phones and computers, by which people can easily fulfill their purchasing needs and demands without ever leaving the comfort of their homes.
+In the ever-evolving world of technology and its services, the demand for a convenient and immersive online shopping experience has reached new heights. With the world embracing digitalization, everything can and is expected to be accessible from the palm of our hands. Let it be education, food, healthcare, clothing, and eletronic goods. Thus, it is crucial that there are always accessible and user-friendly platforms on phones and computers, by which people can easily fulfill their purchasing needs and demands without ever leaving the comfort of their homes.
 
 ## 1.1	Purpose
 
-The proposed “E-Commerce Site for Clothing” addresses this demand for digitalization by providing an online platform where individuals can browse through different clothing types and brands through an intuitive and user-friendly UI and functionalities. Users can easily find their preferred brands, discover new products and compare products of different brands, which is often difficult in physical stores as stores sell limited brands or require an individual to spend hours walking around a market. Thus saving time and energy.
+The proposed “E-Commerce Site for Electronics” addresses this demand for digitalization by providing an online platform where individuals can browse through different electronic products through an intuitive and user-friendly UI and functionalities. Users can easily find their preferred items, discover new products, and compare products of different brands, which is often difficult in physical stores as stores sell limited brands or require an individual to spend hours walking around a market. Thus saving time and energy.
 
 As it is often seen that people of the older generation face difficulties while using online platforms, the ease of use is kept in mind so that the website can be accessed and operated by people of all ages and backgrounds. This will be achieved through well-thought-out color contrasts, large fonts, simple languages, and minimal interaction needed to reach a successful purchase. Customers can also post reviews on forums allowing potential customers to analyze their decisions better.
 
@@ -85,7 +85,7 @@ Developers will use the SRS as a blueprint to build the website and implement th
 
 **Testers:**
 
-Quality Assurance and Testing team will follow the SRS to design test cases to ensure that all features of the website are tested for errors, bugs, and exceptions that may arise while performing their intended goals.
+The Quality Assurance and Testing team will follow the SRS to design test cases to ensure that all features of the website are tested for errors, bugs, and exceptions that may arise while performing their intended goals.
 
 **Marketing Department**
 
@@ -93,11 +93,11 @@ The marketing department will use the SRS to gain insights into the website's fe
 
 **Project Manager:**
 
-The Project Manager will use the SRS to allocate resources, plan development phases and timelines,s and monitor development progress according to the urgency of each feature.
+The Project Manager will use the SRS to allocate resources, plan development phases and timelines, and monitor development progress according to the urgency of each feature.
 
 **Designers:**
 
-Designers may use the SRS to have a better insight on how to develop the UI/UX of the site according to the target customer and market.
+Designers may use the SRS to have a better insight into how to develop the UI/UX of the site according to the target customer and market.
 
 **Business Stakeholders:**
 
@@ -108,19 +108,19 @@ Business owners, investors, and the overall business decision teams will use the
 Customer Representatives and Support may use the SRS to communicate with customers about features the site offers.
 
 ## 1.4	Product Scope
-The product to be built will be an E-Commerce website that sells exclusively clothing products from various brands. The website will have features and functionality that will make it easy to operate for everyone while they browse their required clothing and brands. 
+The product to be built will be an E-Commerce website that sells exclusively electronic products. The website will have features and functionality that will make it easy to operate for everyone while they browse the store. 
 
 **Benefits of the website:**
 
-•	Users can browse and purchase clothing items from the comfort of their homes, ensuring a seamless shopping experience.
+•	Users can browse and purchase electronic items from the comfort of their homes, ensuring a seamless shopping experience.
 
-•	Users can compare and select clothing options to make a better purchase decision according to their budget and preferences.
+•	Users can compare and select from multiple options to make a better purchase decision according to their budget and preferences.
 
 •	Users can pay for their purchases through secure payment gateways where sensitive information remains private.
 
 •	Users can post their experiences and opinions on forums to help others in making informed decisions.
 
-•	Users have access to a diverse range of clothing items from around the world, nullifying  geographical limitations and expanding purchasing 
+•	Users have access to a diverse range of electronic goods from around the world, nullifying  geographical limitations and expanding purchasing 
         options.
 
 •	Users can add or remove products from the cart, and select payment methods for a convenient experience.
@@ -129,15 +129,14 @@ The product to be built will be an E-Commerce website that sells exclusively clo
 
 **Objectives of the website:**
 
-•	Offer a wide range of clothing options to allow users to explore and find their perfect fashion choices.
+•	Offer a wide range of buying options to allow users to explore and find their perfect technology needs.
 
 •	Provide an easy-to-use website with simple UI/UX to allow everyone to seamlessly use the website for shopping.
 
 **Goals of the website:**
 
-•	By providing a diverse range of clothing, the website will encourage users to express themselves and experiment with new trends.
+•	By providing a diverse range of electronic products, the website will encourage users to express themselves and experiment with new technologies and innovations.
 
-•	Make fashion or seamless clothing purchases accessible to everyone. Anyone can find and buy clothing that reflects their personality.
 
 •	Help users make proper decisions when shopping through comparison of products and reading reviews.
 
@@ -158,13 +157,13 @@ The product to be built will be an E-Commerce website that sells exclusively clo
 # Chapter 2
 # Overall Description
 
-A web-based application or website will be built to sell clothing items from a wide range of brands. Customers will browse, compare, read reviews, and finally make their preferred purchases.  An admin side will exist to update the database of products and user information.
+A web-based application or website will be built to sell electronic items from a wide range of types. Customers will browse, compare, read reviews, and finally make their preferred purchases.  An admin side will exist to update the database of products and user information.
 
 ## 2.1 User Classes and Characteristics
 
 •	Shoppers
 
-o	These users are interested in purchasing clothing and accessories online.
+o	These are users who are interested in purchasing products and accessories online.
 
 •	Guest Users:
 
@@ -214,7 +213,7 @@ o	Website administrators are responsible for managing the platform.
 
 •	Users can read/write in English.
 
-•	Users have devices that can access web browsers, especially PC.
+•	Users have devices that can access web browsers, especially PCs.
 
 •	Users have devices that can access the internet.
 
@@ -267,7 +266,7 @@ Acceptance Criteria:
 
 **User Story 3:**
 
-As a user, I want to easily browse the site so that I can skim through various clothing products, filter them based on categories, and see their details and prices.
+As a user, I want to easily browse the site so that I can skim through various electronic products, filter them based on categories, and see their details and prices.
 
 Acceptance Criteria: 
 
@@ -414,12 +413,12 @@ Acceptance Criteria: :
 
 •	The Administrator has to provide and monitor special deals which are redeemable by points.
 
-•	The Administrator has to program how many points are available based on certain algorithms (the number of points is based on the price of purchase etc)
+•	The Administrator has to program how many points are available based on certain algorithms (the number of points is based on the price of purchase etc.)
 
 
 **User Story 14:**
 
-As an administrator, I want to add new clothing products to the website, including product details, images, and pricing, so that I can keep always keep the store up to date with new items.
+As an administrator, I want to add new electronic products to the website, including product details, images, and pricing, so that I can always keep the store up to date with new items.
 
 Acceptance Criteria: 
 
@@ -517,7 +516,7 @@ Acceptance Criteria:
 
 **Security Requirements:**
 
-•	System will use a secure database.
+•	The system will use a secure database.
 
 •	Normal users can just read or write information, but they cannot edit or modify existing information.
 
