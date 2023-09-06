@@ -38,6 +38,8 @@ Revision| Date | Author(s) | Description
 -- | -- | -- | -- |
 1.0 | Md. Nawshan Shariar Nishan | 22/8/2023 | Added New User Stories
 2.0 | Fardin Alam Onon | 22/8/2023 | Added New User Stories
+3.0 | Mahirul Alam Chowdhury| 6/9/2023 | Changed context to Electronics, fixed spelling mistakes and misplaced texts
+
 
 <br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
