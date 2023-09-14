@@ -407,19 +407,6 @@ Acceptance Criteria:
 
 **User Story 13:**
 
-As a user, I want to redeem points for each purchase, so that, I will receive special discounts on certain purchases.
-
-Acceptance Criteria: :
-
-•	The User can redeem points from each subsequent purchase.
-
-•	The Administrator has to provide and monitor special deals which are redeemable by points.
-
-•	The Administrator has to program how many points are available based on certain algorithms (the number of points is based on the price of purchase etc.)
-
-
-**User Story 14:**
-
 As an administrator, I want to add new electronic products to the website, including product details, images, and pricing, so that I can always keep the store up to date with new items.
 
 Acceptance Criteria: 
@@ -430,7 +417,7 @@ Acceptance Criteria:
 
 • After adding a product, it should be immediately visible on the user side.
 
-**User Story 15:**
+**User Story 14:**
 
 As an administrator, I want to update the information on existing products, such as their descriptions, prices, and availability so that I can accommodate any changes.
 
@@ -443,7 +430,7 @@ Acceptance Criteria:
 • After making changes, the updated information should be reflected on the user side.
 
 
-**User Story 16:**
+**User Story 15:**
 
 As an administrator, I want to remove products from the website that are no longer available or relevant, so that redundant or unavailable products are not shown to customers.
 
@@ -457,42 +444,8 @@ Acceptance Criteria:
 
 • After deletion, the product should no longer be visible to users.
 
-**User Story 17:**
 
-As an Administrator, I want to send a notification to the site users, so that they will receive weekly/monthly updates.
-
-Acceptance Criteria:
-
-•	All Site Users will receive email notifications about updates such as new products being added or being on discount.
-
-•	Users are allowed to unsubscribe from weekly notifications.
-
-•	The Administrator has to provide and write the updated information regarding which product they want to advertise.
-
-**User Story 18:**
-
-As a customer, I want to be able to apply coupon codes during checkout to get discounts on my purchases.
-
-Acceptance Criteria:
-
-•	Customers can enter coupon codes to get discounts.
-
-•	Specific coupons will offer specific discounts.
-
-
-**User Story 19:**
-
-As a customer, I want to have a responsive and user-friendly interface that works well on both desktop and mobile devices, so that I can use the site from anywhere.
-
-Acceptance Criteria:
-
-•	The UI/UX has to be user-friendly and easy to use and navigate.
-
-•	The interface should use simple language as much as possible.
-
-•	The UI should be responsive to accommodate both PC and phone.
-
-**User Story 20:**
+**User Story 16:**
 
 As an administrator, I want to generate sales reports and analytics so that I can track the performance of different products and categories.
 
