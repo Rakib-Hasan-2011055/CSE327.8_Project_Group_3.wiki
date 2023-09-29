@@ -91,10 +91,17 @@ Expanded Use Cases describe the use cases in a much more detailed manner such as
 ## Sequence #7
 
 ***
-
 ### Remove products from shopping cart
 
 ![image](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/16657c39-e33b-4977-b553-f31b9f0dca11)
+
+## Sequence #8
+
+***
+Check Cart details
+
+![8](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/0ae5c359-afa4-46a9-895d-517b762313b7)
+
 
 
 ## Sequence #9
@@ -119,6 +126,16 @@ Expanded Use Cases describe the use cases in a much more detailed manner such as
 ### Check order history
 
 ![image](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/3f2e7989-4b93-466e-9d0a-dfe08fd264b1)
+
+
+## Sequence #12
+
+***
+### Add Reviews and Ratings
+
+![12](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/f78f2f0e-9c6e-4b6c-8c0c-e817eca21e66)
+
+
 
 
 ## Sequence #13
