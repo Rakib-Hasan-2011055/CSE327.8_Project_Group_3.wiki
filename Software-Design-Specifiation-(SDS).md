@@ -98,10 +98,9 @@ Expanded Use Cases describe the use cases in a much more detailed manner such as
 ## Sequence #8
 
 ***
-### Check Cart details
+### Check Cart Details
 
-![8](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/0ae5c359-afa4-46a9-895d-517b762313b7)
-
+![8](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/608b7cb7-3a26-4729-9795-64586b3ade18)
 
 
 ## Sequence #9
@@ -133,7 +132,7 @@ Expanded Use Cases describe the use cases in a much more detailed manner such as
 ***
 ### Add Reviews and Ratings
 
-![12](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/f78f2f0e-9c6e-4b6c-8c0c-e817eca21e66)
+
 
 
 
@@ -176,7 +175,7 @@ Pre-condition:
 1.	URL of the registration page from the web browser.
 2.	Database connection to the registration page.
 
-Post condition:
+Post-condition:
 
 1.	Successfully registered: Send a confirmation email to the user’s address. Redirect to the homepage.
 2.	Invalid email address or address already registered to an account: Send a message showing the reason and prompt to re-enter the email address. 
@@ -560,18 +559,16 @@ The system provides a form for the user to write a review and rate the product.
 7. The system displays the submitted review on the product's page, along with the user's username, date of submission, and rating.
 8. The user receives a confirmation message indicating that their review has been successfully submitted.
 
-Pre-Conditions:
-
 Exceptions:
 
 1. If the user has not purchased the product they want to review, they cannot submit a review.
 2. In case of technical issues, such as server errors or network problems, the user may not be able to submit a review.
-Notification: Display an error message informing the user of the technical issue and recommend they try again later.
 
-The user is logged in.
+Pre-Conditions:
 
-1. The user has purchased the product they want to review.
-2. The user is on the product details page.
+1. The user is logged in.
+2. The user has purchased the product they want to review.
+3. The user is on the product details page.
 
 Post-Conditions:
 
