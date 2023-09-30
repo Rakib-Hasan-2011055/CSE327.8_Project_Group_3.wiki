@@ -132,17 +132,32 @@ Expanded Use Cases describe the use cases in a much more detailed manner such as
 ***
 ### Add Reviews and Ratings
 
-
-
-
+![12](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/f294ab3a-28e6-4f17-a8d4-f370bc3310b4)
 
 
 ## Sequence #13
 
 ***
-### Add new product from Admin panel
+### Add New Product from Admin Panel
 
 ![image](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/aa485b84-2cfd-4f2d-9c06-aa96c640edb5)
+
+
+## Sequence #14
+
+***
+### Update Product Details from Admin Panel
+
+![14](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/cfbe1ad5-69ae-45eb-8e4c-d601ae95a8b1)
+
+
+## Sequence #15
+
+***
+### Remove Product from Admin Panel
+
+![15](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/d9f1d1d1-04a4-4b17-97f2-6673c3ed0988)
+
 
 ***
 
