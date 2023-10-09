@@ -53,6 +53,14 @@ Sequence Diagram shows the interaction of actors and system functions in a seque
 
 Expanded Use Cases describe the use cases in a much more detailed manner such as by including the response if an exception occurs, what are the pre-conditions/requirements to be met for a function to work and what are the post-conditions that should happen or may happen after the function is carried out successfully or unsuccessfully. There will be 16 Expanded Use Cases.
 
+# Class Diagram 
+
+![Class Diagram_page-0001](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/3867bc7b-19e4-420a-a3b2-a5afe7b7a852)
+
+
+***
+
+***
 
 # Use-Case Diagram 
 
