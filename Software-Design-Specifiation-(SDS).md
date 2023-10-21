@@ -41,7 +41,7 @@ The Use-Case Diagram acts as the blueprint for understanding the interaction of 
 
 ## Class Diagram 
 
-Class Diagram outlines the relationships and interaction between the classes of the system. For our project, we used file names similar to an entity relationships instead of fixed classes. Since each file serves a specific function or acts as a class. 
+Class Diagram outlines the relationships and interaction between the classes of the system. For our project, we used file names similar to entity relationships instead of fixed classes. Since each file serves a specific function or acts as a class. 
 
 
 ## Sequence Diagram 
@@ -52,6 +52,23 @@ Sequence Diagram shows the interaction of actors and system functions in a seque
 ## Expanded Use Cases 
 
 Expanded Use Cases describe the use cases in a much more detailed manner such as by including the response if an exception occurs, what are the pre-conditions/requirements to be met for a function to work and what are the post-conditions that should happen or may happen after the function is carried out successfully or unsuccessfully. There will be 16 Expanded Use Cases.
+
+
+# Design Pattern
+
+MVC or Model-View-Controller Design Pattern will be used. For each feature/site page, a named folder will be created where each folder will contain a model file, a controller file, and a view file. Sites with less function and database handling where both are done in a single logic can be added to either model or controller.
+
+Folder structure example:
+shop3/search/
+
+           search_view.php
+
+           search_controller.php
+
+           search_model.php
+
+***
+
 
 # Class Diagram 
 
