@@ -1,18 +1,19 @@
-# Documentation Tool: PHPDocumentor
+# Documentation Tool: Doxygen
 
-**Done by: Md. Nawshan Shariar Nishan, Md. Rakib Hasan Bhuiyan**
+**Done by: Mahirul Alam Chowdhury, Md. Rakib Hasan Bhuiyan**
 
 ## Installation Process:
 
 Follow the steps shown in the YouTube Video below (Link Given):
 
-Installation Process Link: [Install Guide](https://www.youtube.com/watch?v=wipJ6u784Qc&t=4s&ab_channel=NixiHost)
+Installation Process Link: https://youtu.be/mgVgZjaeNkw?feature=shared
 
-## Using PHPDocumentor
+## Using Doxygen
 
-Follow the steps shown in the YouTube Video below to have an idea about how to generate documentation from PHP source codes using the “PHPDocumentor” documentation tool (Link Given):
 
-Link: [Using PHPDocumentor](https://www.youtube.com/watch?v=4121K5bI2C0&ab_channel=SalahElabbar)
+Follow the steps given in the manual to generate documentation. Also you can use the youtube video given above.
+
+Doxygen User Manual: https://www.doxygen.nl/manual/install.html
 
 ***
 
@@ -20,9 +21,12 @@ Link: [Using PHPDocumentor](https://www.youtube.com/watch?v=4121K5bI2C0&ab_chann
 
 ### Source Code: 
 
-![1](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/fc1a9936-931a-4325-b912-23e4fad17e6b)
+![sample](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/2788e897-48ff-4351-bea3-52bf0f54809d)
+
+
 
 ### HTML Documentation that is generated: 
 
-![2](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/f54d4bf4-aa73-4cce-ad65-ac6e73118c42)
+![doxygen](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/c684a820-6804-4141-b938-ce75fe12844f)
+
 
