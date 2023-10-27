@@ -56,7 +56,7 @@ Expanded Use Cases describe the use cases in a much more detailed manner such as
 
 # Design Pattern
 
-MVC or Model-View-Controller Design Pattern will be used. For each feature/site page, a named folder will be created where each folder will contain a model file, a controller file, and a view file. Sites with less function and database handling where both are done in a single logic can be added to either model or controller.
+MVC or Model-View-Controller Design Pattern will be used. For each feature/site page, a named folder will be created where each folder will contain a model file, a controller file, and a view file. Sites with less function and database handling where both are done in a single logic can be added to either model or controller. View will contain visual elements like HTML and CSS, Model will contain database handling, Controller will contain database functionalities and/or business logic that gives a page its functionalities.
 
 Folder structure example:
 shop3/search/
