@@ -7,7 +7,7 @@
 [Coding Standard.pdf](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/files/12439177/Coding.Standard.pdf)
 
 
-# For all: for file name with multiple words use underline '_' for example: home_test, admin_css.
+## For all: for file names with multiple words, use underline '_' to separate. Ex: home_view.php
 
 ## HTML
 
