@@ -105,6 +105,18 @@ shop3/search/
 
 ![image](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/f5b2b393-911d-42ad-80f7-4cbdbe10b5db)
 
+
+## Sequence #5
+
+***
+
+### Obtain detailed view of product
+
+![Sequence 5](https://github.com/Rakib-Hasan-2011055/CSE327.8_Project_Group_3/assets/62341446/7a107b24-97d6-4ccb-b546-c7e858ae977f)
+
+
+
+
 ## Sequence #6
 
 ***
