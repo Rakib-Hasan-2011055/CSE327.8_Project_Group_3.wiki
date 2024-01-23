@@ -7,7 +7,7 @@ Date/Location: 14-9-2023 at 9:00 PM in Google Meet and Slack.
 
 * We need to make Sequence Diagrams from User Stories in our SRS
 
-* Expanded Class Diagrams can be easily made from User Stories     as well following format from classes.
+* Expanded Class Diagrams can be easily made from User Stories as well following format from classes.
 
 * Expanded Class Diagrams, Use-Case Diagram and Class Diagram can be easily made from User Stories as well following format from classes. 
 
